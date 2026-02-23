@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priti Makeup Artist | Luxury Studio</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#0a0a0a;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* GOLD GLITTER ANIMATION */
+.gold-text{
+    font-size:60px;
+    background: linear-gradient(90deg, #d4af37, #fff5b1, #d4af37);
+    background-size:200% auto;
+    color:transparent;
+    background-clip:text;
+    -webkit-background-clip:text;
+    animation: shine 3s linear infinite;
+}
+@keyframes shine{
+    to { background-position:200% center; }
+}
+
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+}
+
+.btn{
+    margin-top:20px;
+    padding:14px 40px;
+    background:gold;
+    color:black;
+    border:none;
+    font-weight:bold;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+section{
+    padding:80px 10%;
+    text-align:center;
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+h2{
+    color:gold;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:15px;
+    border:1px solid gold;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    border:none;
+}
+
+footer{
+    background:black;
+    padding:20px;
+    border-top:1px solid gold;
+}
+
+/* WhatsApp Floating */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1 class="gold-text">Priti Makeup Artist</h1>
+<p>Luxury Bridal & HD Makeovers</p>
+<button class="btn" onclick="window.location.href='tel:7694863450'">Book Now</button>
+</header>
+
+<section>
+<h2>Premium Services</h2>
+<div class="services">
+<div class="card">Bridal Makeup</div>
+<div class="card">Reception Makeup</div>
+<div class="card">Engagement Makeup</div>
+<div class="card">Party Makeup</div>
+<div class="card">HD & Airbrush</div>
+<div class="card">Hair Styling</div>
+</div>
+</section>
+
+<section>
+<h2>Online Booking</h2>
+<form action="https://formsubmit.co/your-email@gmail.com" method="POST">
+<input type="text" placeholder="Your Name" required>
+<input type="tel" placeholder="Phone Number" required>
+<input type="date" required>
+<textarea placeholder="Event Details"></textarea>
+<button class="btn" type="submit">Submit Booking</button>
+</form>
+</section>
+
+<footer>
+© 2026 Priti Makeup Artist | Starting ₹7,000 – ₹12,000
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917694863450">WhatsApp</a>
+
+</body>
+</html>
